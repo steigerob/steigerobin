@@ -6,11 +6,13 @@ subtitle: "Praa voceeeee meu amore ❤️"
 
 # Edit this file only:
 # - `text` supports Markdown
+# - `password` is requested before that day's door opens
 # - use either `video_mp4` (self-hosted) OR `video_youtube` (unlisted YouTube)
 # - `spotify` can be a normal share link or an embed link
 
 days:
   - day: 1
+    password: "dumbafaia"
     title: "HEEEEEE"
     text: |
       Dein Text für den 1. Dezember.
@@ -18,119 +20,142 @@ days:
     video_mp4: /files/videos/DWA.optimized.mp4
     video_poster: /files/images/wedding/yes_i_do.jpg
     # video_youtube: https://www.youtube.com/watch?v=VIDEO_ID
-    # spotify: https://open.spotify.com/track/TRACK_ID
+    spotify: https://open.spotify.com/intl-de/track/4nHxblCYu7x3rKpzYlOyVw?si=37bf67d84e1e4b1e
 
   - day: 2
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 2. Dezember.
 
   - day: 3
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 3. Dezember.
 
   - day: 4
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 4. Dezember.
 
   - day: 5
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 5. Dezember.
 
   - day: 6
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 6. Dezember.
 
   - day: 7
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 7. Dezember.
 
   - day: 8
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 8. Dezember.
 
   - day: 9
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 9. Dezember.
 
   - day: 10
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 10. Dezember.
 
   - day: 11
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 11. Dezember.
 
   - day: 12
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 12. Dezember.
 
   - day: 13
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 13. Dezember.
 
   - day: 14
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 14. Dezember.
 
   - day: 15
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 15. Dezember.
 
   - day: 16
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 16. Dezember.
 
   - day: 17
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 17. Dezember.
 
   - day: 18
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 18. Dezember.
 
   - day: 19
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 19. Dezember.
 
   - day: 20
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 20. Dezember.
 
   - day: 21
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 21. Dezember.
 
   - day: 22
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 22. Dezember.
 
   - day: 23
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 23. Dezember.
 
   - day: 24
+    password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 24. Dezember.

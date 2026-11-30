@@ -29,7 +29,7 @@
     const lookup = Object.fromEntries(parts.map((part) => [part.type, part.value]));
 
     return {
-      year: Number.parseInt(2027, 10),
+      year: Number.parseInt(lookup.year, 10),
       month: Number.parseInt(lookup.month, 10),
       day: Number.parseInt(lookup.day, 10),
     };
@@ -255,6 +255,14 @@
 
     const modal = root.querySelector("#ak-day-modal");
     const modalClose = modal?.querySelector(".ak-modal-close");
+    const passwordModal = root.querySelector("#ak-password-modal");
+    const passwordCard = passwordModal?.querySelector(".ak-password-card");
+    const passwordForm = passwordModal?.querySelector("#ak-password-form");
+    const passwordClose = passwordModal?.querySelector(".ak-password-close");
+    const passwordCancel = passwordModal?.querySelector(".ak-password-cancel");
+    const passwordInput = passwordModal?.querySelector("#ak-password-input");
+    const passwordDay = passwordModal?.querySelector("#ak-password-day");
+    const passwordError = passwordModal?.querySelector("#ak-password-error");
     const toast = root.querySelector("#ak-toast");
     const confetti = root.querySelector(".ak-confetti");
     const calendarYear = Number.parseInt(root.dataset.year || "", 10) || new Date().getFullYear();
@@ -266,6 +274,7 @@
     let toastTimer = null;
     let openTimer = null;
     let activeDay = null;
+    let pendingPasswordRequest = null;
 
     createSnow(root.querySelector(".ak-snow"));
 
@@ -293,6 +302,49 @@
         url.searchParams.delete("day");
       }
       window.history.replaceState({}, "", url);
+    };
+
+    const resetPasswordForm = () => {
+      passwordForm?.reset();
+      passwordCard?.classList.remove("is-shaking");
+      passwordInput?.removeAttribute("aria-invalid");
+      if (passwordError) passwordError.hidden = true;
+    };
+
+    const closePasswordPrompt = ({ updateUrl = false } = {}) => {
+      if (updateUrl) setUrlDay(null);
+      pendingPasswordRequest = null;
+
+      if (passwordModal?.open && typeof passwordModal.close === "function") {
+        passwordModal.close();
+      } else {
+        passwordModal?.removeAttribute("open");
+      }
+
+      resetPasswordForm();
+      if (!modal?.open) document.body.classList.remove("ak-modal-open");
+    };
+
+    const showPasswordPrompt = (day, options) => {
+      if (!passwordModal || !passwordInput) {
+        showToast("Die Passwortabfrage konnte leider nicht geöffnet werden.");
+        return;
+      }
+
+      pendingPasswordRequest = { day, options };
+      resetPasswordForm();
+      if (passwordDay) passwordDay.textContent = pad2(day);
+
+      if (!passwordModal.open) {
+        if (typeof passwordModal.showModal === "function") {
+          passwordModal.showModal();
+        } else {
+          passwordModal.setAttribute("open", "");
+        }
+      }
+
+      document.body.classList.add("ak-modal-open");
+      window.requestAnimationFrame(() => passwordInput.focus({ preventScroll: true }));
     };
 
     const resetDoors = () => {
@@ -357,18 +409,10 @@
       modalClose?.focus({ preventScroll: true });
     };
 
-    const openDay = (day, { animate = true, updateUrl = true } = {}) => {
+    const openVerifiedDay = (day, { animate = true, updateUrl = true } = {}) => {
       if (!day) return;
 
       const door = root.querySelector(`.ak-door[data-day="${day}"]`);
-      if (day > unlockedUpToDay) {
-        door?.classList.remove("is-shaking");
-        void door?.offsetWidth;
-        door?.classList.add("is-shaking");
-        showToast(`Dieses Türchen öffnet sich erst am ${day}. Dezember. 🎁`);
-        return;
-      }
-
       if (updateUrl) setUrlDay(day);
       window.clearTimeout(openTimer);
       resetDoors();
@@ -384,13 +428,43 @@
       );
     };
 
+    const openDay = (day, { animate = true, updateUrl = true } = {}) => {
+      if (!day) return;
+
+      const door = root.querySelector(`.ak-door[data-day="${day}"]`);
+      if (day > unlockedUpToDay) {
+        door?.classList.remove("is-shaking");
+        void door?.offsetWidth;
+        door?.classList.add("is-shaking");
+        showToast(`Dieses Türchen öffnet sich erst am ${day}. Dezember. 🎁`);
+        return;
+      }
+
+      const dayElement = root.querySelector(`.ak-day[data-day="${day}"]`);
+      if (!dayElement) {
+        showToast("Ups — für diesen Tag fehlt noch Inhalt.");
+        return;
+      }
+
+      const password = dayElement.dataset.password || "";
+      if (password) {
+        showPasswordPrompt(day, { animate, updateUrl });
+        return;
+      }
+
+      openVerifiedDay(day, { animate, updateUrl });
+    };
+
     doorElements.forEach((door) => {
       const doorDay = Number.parseInt(door.dataset.day || "", 10);
       if (!Number.isFinite(doorDay)) return;
 
       const unlocked = doorDay <= unlockedUpToDay;
+      const dayElement = root.querySelector(`.ak-day[data-day="${doorDay}"]`);
+      const passwordProtected = Boolean(dayElement?.dataset.password);
       door.classList.toggle("is-unlocked", unlocked);
       door.classList.toggle("is-locked", !unlocked);
+      door.classList.toggle("is-password-protected", unlocked && passwordProtected);
 
       if (unlocked) {
         door.removeAttribute("aria-disabled");
@@ -404,6 +478,57 @@
       });
 
       door.addEventListener("animationend", () => door.classList.remove("is-shaking"));
+    });
+
+    passwordForm?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!pendingPasswordRequest || !passwordInput) return;
+
+      const dayElement = root.querySelector(`.ak-day[data-day="${pendingPasswordRequest.day}"]`);
+      const expectedPassword = dayElement?.dataset.password || "";
+
+      if (passwordInput.value !== expectedPassword) {
+        passwordInput.setAttribute("aria-invalid", "true");
+        if (passwordError) passwordError.hidden = false;
+        passwordCard?.classList.remove("is-shaking");
+        void passwordCard?.offsetWidth;
+        passwordCard?.classList.add("is-shaking");
+        passwordInput.select();
+        return;
+      }
+
+      const request = pendingPasswordRequest;
+      closePasswordPrompt();
+      openVerifiedDay(request.day, request.options);
+    });
+
+    passwordInput?.addEventListener("input", () => {
+      passwordInput.removeAttribute("aria-invalid");
+      if (passwordError) passwordError.hidden = true;
+    });
+
+    const cancelPasswordPrompt = () => closePasswordPrompt({ updateUrl: true });
+    passwordClose?.addEventListener("click", cancelPasswordPrompt);
+    passwordCancel?.addEventListener("click", cancelPasswordPrompt);
+
+    passwordModal?.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      cancelPasswordPrompt();
+    });
+
+    passwordModal?.addEventListener("click", (event) => {
+      if (event.target !== passwordModal) return;
+
+      const rect = passwordCard?.getBoundingClientRect();
+      if (!rect) return;
+
+      const outsideCard =
+        event.clientX < rect.left ||
+        event.clientX > rect.right ||
+        event.clientY < rect.top ||
+        event.clientY > rect.bottom;
+
+      if (outsideCard) cancelPasswordPrompt();
     });
 
     modalClose?.addEventListener("click", () => closeModal());

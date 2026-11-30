@@ -496,6 +496,12 @@ a {
   text-shadow: 0 0 8px #fff2a3;
 }
 
+.ak-door.is-unlocked.is-password-protected .ak-door-state::before {
+  content: "🔑";
+  font-size: 0.86rem;
+  filter: drop-shadow(0 0 5px rgba(255, 242, 163, 0.9));
+}
+
 .ak-door:hover:not(.is-locked),
 .ak-door:focus-visible:not(.is-locked) {
   z-index: 5;
@@ -547,6 +553,233 @@ a {
 
 .ak-footer-text span {
   color: #ff5b72;
+}
+
+/* Password prompt */
+.ak-password-modal {
+  width: min(92vw, 500px);
+  max-width: none;
+  max-height: 92dvh;
+  margin: auto;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 22px;
+  background: transparent;
+  color: var(--ak-ink);
+}
+
+.ak-password-modal::backdrop {
+  background:
+    radial-gradient(circle at 50% 30%, rgba(179, 19, 43, 0.28), transparent 34rem),
+    rgba(3, 20, 17, 0.86);
+  backdrop-filter: blur(7px);
+}
+
+.ak-password-modal[open] {
+  animation: ak-modal-in 300ms cubic-bezier(0.18, 0.85, 0.35, 1.18) both;
+}
+
+.ak-password-card {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border: 6px solid var(--ak-red-dark);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 92% 20%, rgba(255, 223, 0, 0.2), transparent 9rem),
+    linear-gradient(155deg, #fffdf2, #ffedbd);
+  box-shadow:
+    0 0 0 4px var(--ak-gold),
+    0 30px 90px rgba(0, 0, 0, 0.62);
+}
+
+.ak-password-card::before,
+.ak-password-card::after {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.ak-password-card::before {
+  right: -15px;
+  bottom: -27px;
+  content: "🌺";
+  font-size: 5.2rem;
+  transform: rotate(-18deg);
+}
+
+.ak-password-card::after {
+  top: 57px;
+  left: -13px;
+  color: #1769c2;
+  content: "❄";
+  font-size: 4.7rem;
+  transform: rotate(12deg);
+}
+
+.ak-password-card.is-shaking {
+  animation: ak-password-shake 420ms ease;
+}
+
+.ak-password-garland {
+  position: relative;
+  z-index: 2;
+  padding: 10px 52px 9px 18px;
+  background: linear-gradient(90deg, #7e0c20, #bd1731 48%, #087044);
+  color: #ffe68a;
+  font-size: 0.95rem;
+  letter-spacing: 0.25em;
+  text-align: center;
+}
+
+.ak-password-close {
+  position: absolute;
+  z-index: 10;
+  top: 7px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0 0 3px;
+  border: 2px solid rgba(255, 240, 183, 0.72);
+  border-radius: 50%;
+  background: #fff7d9;
+  box-shadow: 0 3px 9px rgba(66, 5, 14, 0.35);
+  color: #8d1125;
+  cursor: pointer;
+  font: 900 1.75rem/1 "Nunito", sans-serif;
+}
+
+.ak-password-close:hover,
+.ak-password-close:focus-visible {
+  background: #ffe585;
+  outline: 3px solid rgba(255, 255, 255, 0.8);
+  transform: rotate(7deg) scale(1.05);
+}
+
+.ak-password-content {
+  position: relative;
+  z-index: 1;
+  padding: 28px clamp(22px, 7vw, 42px) 34px;
+  text-align: center;
+}
+
+.ak-password-icon {
+  margin-bottom: 6px;
+  font-size: 3.2rem;
+  filter: drop-shadow(0 5px 8px rgba(74, 31, 5, 0.22));
+}
+
+.ak-password-kicker {
+  margin: 0 0 7px;
+  color: var(--ak-green);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ak-password-title {
+  margin: 0;
+  color: #8e1024;
+  font-family: "Mountains of Christmas", "Nunito", cursive;
+  font-size: clamp(2rem, 8vw, 2.8rem);
+  line-height: 1.03;
+}
+
+.ak-password-hint {
+  margin: 10px auto 20px;
+  max-width: 360px;
+  color: #5b4335;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.ak-password-label {
+  display: block;
+  margin-bottom: 7px;
+  color: #61300e;
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.ak-password-input {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 14px;
+  border: 3px solid #c69334;
+  border-radius: 12px;
+  outline: 0;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: inset 0 2px 6px rgba(82, 45, 12, 0.1);
+  color: #3d251a;
+  font: 800 1.1rem/1 "Nunito", sans-serif;
+  letter-spacing: 0.08em;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.ak-password-input:focus {
+  border-color: var(--ak-green);
+  box-shadow: 0 0 0 4px rgba(8, 116, 67, 0.18), inset 0 2px 6px rgba(82, 45, 12, 0.08);
+}
+
+.ak-password-input[aria-invalid="true"] {
+  border-color: var(--ak-red);
+  box-shadow: 0 0 0 4px rgba(179, 19, 43, 0.16);
+}
+
+.ak-password-error {
+  margin: 9px 2px 0;
+  color: #a10f26;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.ak-password-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 21px;
+}
+
+.ak-password-cancel,
+.ak-password-submit {
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font: 900 0.9rem/1.2 "Nunito", sans-serif;
+}
+
+.ak-password-cancel {
+  border: 2px solid #c9a868;
+  background: #fff8e4;
+  color: #70451e;
+}
+
+.ak-password-submit {
+  border: 2px solid #064d32;
+  background: linear-gradient(135deg, #0b8950, #055c3a);
+  box-shadow: 0 5px 12px rgba(3, 67, 47, 0.25);
+  color: #fff9e6;
+}
+
+.ak-password-cancel:hover,
+.ak-password-cancel:focus-visible,
+.ak-password-submit:hover,
+.ak-password-submit:focus-visible {
+  outline: 3px solid rgba(242, 193, 78, 0.5);
+  outline-offset: 2px;
+  transform: translateY(-1px);
 }
 
 /* Day modal */
@@ -833,6 +1066,13 @@ a {
   to { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
 }
 
+@keyframes ak-password-shake {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  25% { transform: translateX(-8px) rotate(-0.7deg); }
+  50% { transform: translateX(7px) rotate(0.7deg); }
+  75% { transform: translateX(-4px) rotate(-0.35deg); }
+}
+
 @keyframes ak-toast-in {
   from { opacity: 0; transform: translateY(14px) scale(0.95); }
   to { opacity: 1; transform: translateY(0) scale(1); }
@@ -916,6 +1156,23 @@ a {
 
   .ak-modal {
     width: 94vw;
+  }
+
+  .ak-password-modal {
+    width: 94vw;
+  }
+
+  .ak-password-content {
+    padding: 22px 18px 26px;
+  }
+
+  .ak-password-actions {
+    flex-direction: column-reverse;
+  }
+
+  .ak-password-cancel,
+  .ak-password-submit {
+    width: 100%;
   }
 
   .ak-modal-scroll {

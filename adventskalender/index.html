@@ -101,7 +101,13 @@ permalink: /adventskalender/
           {% assign i = entry.day %}
           {% assign day_str = i | prepend: '0' | slice: -2, 2 %}
 
-          <article class="ak-day" data-day="{{ i }}" id="day-{{ day_str }}" hidden>
+          <article
+            class="ak-day"
+            data-day="{{ i }}"
+            data-password="{{ entry.password | default: '' | escape }}"
+            id="day-{{ day_str }}"
+            hidden
+          >
             <p class="ak-day-date">Türchen {{ day_str }} · Portinha {{ day_str }}</p>
             <h2 class="ak-day-title" id="ak-day-title-{{ day_str }}">
               {{ day_str }}. Dezember{% if entry.title and entry.title != '' %}: {{ entry.title }}{% endif %}
@@ -139,6 +145,42 @@ permalink: /adventskalender/
         {% endfor %}
       </div>
     </div>
+  </dialog>
+
+  <dialog class="ak-password-modal" id="ak-password-modal" aria-labelledby="ak-password-title">
+    <form class="ak-password-card" id="ak-password-form" novalidate>
+      <div class="ak-password-garland" aria-hidden="true">🎄 ✦ 🔑 ✦ 🎁</div>
+      <button class="ak-password-close" type="button" aria-label="Passwortabfrage schließen">×</button>
+
+      <div class="ak-password-content">
+        <div class="ak-password-icon" aria-hidden="true">🔐</div>
+        <p class="ak-password-kicker">Senha secreta · Geheimes Passwort</p>
+        <h2 class="ak-password-title" id="ak-password-title">
+          Türchen <span id="ak-password-day"></span> wartet auf dich
+        </h2>
+        <p class="ak-password-hint">Digite a senha para abrir · Gib das Passwort zum Öffnen ein</p>
+
+        <label class="ak-password-label" for="ak-password-input">Passwort</label>
+        <input
+          class="ak-password-input"
+          id="ak-password-input"
+          name="password"
+          type="password"
+          autocomplete="off"
+          enterkeyhint="go"
+          spellcheck="false"
+          required
+        >
+        <p class="ak-password-error" id="ak-password-error" role="alert" hidden>
+          Das war leider nicht das richtige Passwort. Versuch es noch einmal. ❤️
+        </p>
+
+        <div class="ak-password-actions">
+          <button class="ak-password-cancel" type="button">Später</button>
+          <button class="ak-password-submit" type="submit">Türchen öffnen ✨</button>
+        </div>
+      </div>
+    </form>
   </dialog>
 
   <div class="ak-confetti" aria-hidden="true"></div>
