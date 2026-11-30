@@ -1,0 +1,136 @@
+year: 2026
+timezone: Europe/Berlin
+
+title: "Wislas E-Adventskalender"
+subtitle: "Praa voceeeee meu amore ❤️"
+
+# Edit this file only:
+# - `text` supports Markdown
+# - use either `video_mp4` (self-hosted) OR `video_youtube` (unlisted YouTube)
+# - `spotify` can be a normal share link or an embed link
+
+days:
+  - day: 1
+    title: "HEEEEEE"
+    text: |
+      Dein Text für den 1. Dezember.
+
+    video_mp4: /files/videos/DWA.optimized.mp4
+    video_poster: /files/images/wedding/yes_i_do.jpg
+    # video_youtube: https://www.youtube.com/watch?v=VIDEO_ID
+    # spotify: https://open.spotify.com/track/TRACK_ID
+
+  - day: 2
+    title: ""
+    text: |
+      Dein Text für den 2. Dezember.
+
+  - day: 3
+    title: ""
+    text: |
+      Dein Text für den 3. Dezember.
+
+  - day: 4
+    title: ""
+    text: |
+      Dein Text für den 4. Dezember.
+
+  - day: 5
+    title: ""
+    text: |
+      Dein Text für den 5. Dezember.
+
+  - day: 6
+    title: ""
+    text: |
+      Dein Text für den 6. Dezember.
+
+  - day: 7
+    title: ""
+    text: |
+      Dein Text für den 7. Dezember.
+
+  - day: 8
+    title: ""
+    text: |
+      Dein Text für den 8. Dezember.
+
+  - day: 9
+    title: ""
+    text: |
+      Dein Text für den 9. Dezember.
+
+  - day: 10
+    title: ""
+    text: |
+      Dein Text für den 10. Dezember.
+
+  - day: 11
+    title: ""
+    text: |
+      Dein Text für den 11. Dezember.
+
+  - day: 12
+    title: ""
+    text: |
+      Dein Text für den 12. Dezember.
+
+  - day: 13
+    title: ""
+    text: |
+      Dein Text für den 13. Dezember.
+
+  - day: 14
+    title: ""
+    text: |
+      Dein Text für den 14. Dezember.
+
+  - day: 15
+    title: ""
+    text: |
+      Dein Text für den 15. Dezember.
+
+  - day: 16
+    title: ""
+    text: |
+      Dein Text für den 16. Dezember.
+
+  - day: 17
+    title: ""
+    text: |
+      Dein Text für den 17. Dezember.
+
+  - day: 18
+    title: ""
+    text: |
+      Dein Text für den 18. Dezember.
+
+  - day: 19
+    title: ""
+    text: |
+      Dein Text für den 19. Dezember.
+
+  - day: 20
+    title: ""
+    text: |
+      Dein Text für den 20. Dezember.
+
+  - day: 21
+    title: ""
+    text: |
+      Dein Text für den 21. Dezember.
+
+  - day: 22
+    title: ""
+    text: |
+      Dein Text für den 22. Dezember.
+
+  - day: 23
+    title: ""
+    text: |
+      Dein Text für den 23. Dezember.
+
+  - day: 24
+    title: ""
+    text: |
+      Dein Text für den 24. Dezember.

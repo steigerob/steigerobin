@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="shortcut icon" href="{{ 'files/images/favicon.ico' | relative_url }}" title="Favicon" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ 'assets/css/adventskalender.css' | relative_url }}?v=2">
+  {% if page.extra_css %}{{ page.extra_css }}{% endif %}
+</head>
+
+<body>
+  {{ content }}
+
+  <script src="{{ 'assets/js/adventskalender.js' | relative_url }}?v=2"></script>
+  {% if page.extra_js %}{{ page.extra_js }}{% endif %}
+</body>
+</html>

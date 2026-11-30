@@ -1,0 +1,145 @@
+---
+layout: adventskalender
+title: Wislas E-Adventskalender
+permalink: /adventskalender/
+---
+
+<main
+  class="ak"
+  id="adventskalender"
+  data-year="{{ site.data.adventskalender.year | default: 2026 }}"
+  data-timezone="{{ site.data.adventskalender.timezone | default: 'Europe/Berlin' }}"
+>
+  <div class="ak-snow" aria-hidden="true"></div>
+
+  <header class="ak-header">
+    <p class="ak-kicker">
+      <span>Frohe Weihnachten</span>
+      <span class="ak-kicker-heart" aria-hidden="true">♥</span>
+      <span>Feliz Natal</span>
+    </p>
+
+    <!-- <div class="ak-flags" aria-hidden="true">
+      <span class="ak-flag ak-flag-de"></span>
+      <span class="ak-flags-line"></span>
+      <span class="ak-flag ak-flag-br"></span>
+    </div> -->
+
+    <h1 class="ak-title">{{ site.data.adventskalender.title | default: 'Wislas E-Adventskalender' }}</h1>
+    {% if site.data.adventskalender.subtitle %}
+      <p class="ak-subtitle">{{ site.data.adventskalender.subtitle }}</p>
+    {% endif %}
+    <!-- <p class="ak-hint">
+      Öffne jeden Tag ein Türchen · Abra uma portinha por dia
+    </p> -->
+  </header>
+
+  <section class="ak-calendar" aria-labelledby="ak-calendar-label">
+    <h2 class="ak-visually-hidden" id="ak-calendar-label">Adventskalender Türen</h2>
+
+    <div class="ak-lights" aria-hidden="true">
+      {% for light in (1..18) %}
+        <span style="--ak-light-index: {{ light }}"></span>
+      {% endfor %}
+    </div>
+
+    <div class="ak-corner ak-corner-winter" aria-hidden="true">❄️🎄</div>
+    <div class="ak-corner ak-corner-tropical" aria-hidden="true">🌺🌴</div>
+
+    <section class="ak-grid" aria-label="24 Adventskalender-Türen">
+      {% for i in (1..24) %}
+        {% assign day_str = i | prepend: '0' | slice: -2, 2 %}
+        {% assign door_variant = i | modulo: 6 %}
+        {% assign surprise_variant = i | modulo: 5 %}
+        <a
+          class="ak-door ak-door-{{ door_variant }}"
+          data-day="{{ i }}"
+          href="?day={{ day_str }}"
+          aria-label="Tür {{ i }} öffnen"
+        >
+          <span class="ak-door-frame">
+            <span class="ak-door-inside" aria-hidden="true">
+              {% case surprise_variant %}
+                {% when 0 %}💌
+                {% when 1 %}✨
+                {% when 2 %}🎁
+                {% when 3 %}❤️
+                {% else %}🌟
+              {% endcase %}
+            </span>
+            <span class="ak-door-panel">
+              <span class="ak-door-number">{{ i }}</span>
+              <span class="ak-door-knob" aria-hidden="true"></span>
+              <span class="ak-door-state" aria-hidden="true"></span>
+            </span>
+          </span>
+        </a>
+      {% endfor %}
+    </section>
+
+    <!-- <p class="ak-calendar-note">
+      <span aria-hidden="true">✨</span>
+      Mit Liebe zwischen Deutschland und Brasilien
+      <span aria-hidden="true">✨</span>
+    </p> -->
+  </section>
+<!-- 
+  <footer class="ak-footer">
+    <p class="ak-footer-text">Für Wisla, com muito amor <span aria-hidden="true">♥</span></p>
+  </footer> -->
+
+  <div class="ak-toast" id="ak-toast" role="status" aria-live="polite" hidden></div>
+
+  <dialog class="ak-modal" id="ak-day-modal" aria-label="Adventskalender-Türchen">
+    <div class="ak-modal-card">
+      <div class="ak-modal-garland" aria-hidden="true">✦ ❄ ♥ ✦ 🌺 ✦ ♥ ❄ ✦</div>
+      <button class="ak-modal-close" type="button" aria-label="Türchen schließen">×</button>
+
+      <div class="ak-modal-scroll">
+        {% assign days = site.data.adventskalender.days | sort: 'day' %}
+        {% for entry in days %}
+          {% assign i = entry.day %}
+          {% assign day_str = i | prepend: '0' | slice: -2, 2 %}
+
+          <article class="ak-day" data-day="{{ i }}" id="day-{{ day_str }}" hidden>
+            <p class="ak-day-date">Türchen {{ day_str }} · Portinha {{ day_str }}</p>
+            <h2 class="ak-day-title" id="ak-day-title-{{ day_str }}">
+              {{ day_str }}. Dezember{% if entry.title and entry.title != '' %}: {{ entry.title }}{% endif %}
+            </h2>
+
+            {% if entry.text %}
+              <div class="ak-text">{{ entry.text | markdownify }}</div>
+            {% endif %}
+
+            {% if entry.video_mp4 %}
+              <div class="ak-video">
+                <video
+                  class="ak-video-player"
+                  controls
+                  playsinline
+                  preload="none"
+                  {% if entry.video_poster %}poster="{{ entry.video_poster | relative_url }}"{% endif %}
+                >
+                  <source src="{{ entry.video_mp4 | relative_url }}" type="video/mp4">
+                  Dein Browser kann dieses Video leider nicht direkt abspielen.
+                </video>
+                <p class="ak-media-status" hidden>
+                  <span class="ak-media-status-text">Das Video konnte nicht geladen werden.</span>
+                  <a href="{{ entry.video_mp4 | relative_url }}" target="_blank" rel="noopener">Video direkt öffnen</a>
+                </p>
+              </div>
+            {% elsif entry.video_youtube %}
+              <div class="ak-embed ak-youtube" data-youtube-url="{{ entry.video_youtube }}"></div>
+            {% endif %}
+
+            {% if entry.spotify %}
+              <div class="ak-embed ak-spotify" data-spotify-url="{{ entry.spotify }}"></div>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  </dialog>
+
+  <div class="ak-confetti" aria-hidden="true"></div>
+</main>
