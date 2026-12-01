@@ -5,7 +5,9 @@ keywords: "robotics software engineer, ROS 2, autonomous systems, SLAM, safety v
 baseurl: ""
 # Set your production URL, e.g., "https://username.github.io"
 url: ""
+data_dir: adventskalender
 plugins:
   - jekyll-feed
 exclude:
   - README.md
+  - adventskalender/adventskalender.yml

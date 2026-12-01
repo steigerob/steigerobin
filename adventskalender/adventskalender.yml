@@ -2,7 +2,7 @@ year: 2026
 timezone: Europe/Berlin
 
 title: "Wislas E-Adventskalender"
-subtitle: "Praa voceeeee meu amore ❤️"
+# subtitle: "Praa voceeeee meu amore ❤️"
 
 # Edit this file only:
 # - `text` supports Markdown
@@ -13,14 +13,15 @@ subtitle: "Praa voceeeee meu amore ❤️"
 days:
   - day: 1
     password: "dumbafaia"
-    title: "HEEEEEE"
+    title: "Glückwunsch und herzlich Willkommen!"
     text: |
-      Dein Text für den 1. Dezember.
+      Von nun an gibt es jeden Tag eine kleine Überraschung für dich.
 
-    video_mp4: /files/videos/DWA.optimized.mp4
-    video_poster: /files/images/wedding/yes_i_do.jpg
+
+    video_mp4: /adventskalender/videos/01.mp4
+    video_poster: /adventskalender/images/dumba-bells.jpg
     # video_youtube: https://www.youtube.com/watch?v=VIDEO_ID
-    spotify: https://open.spotify.com/intl-de/track/4nHxblCYu7x3rKpzYlOyVw?si=37bf67d84e1e4b1e
+    spotify: https://open.spotify.com/track/2XRct9cBtnQYW8M63aoSz9?si=da2bd06de6c74455
 
   - day: 2
     password: "dumbafaia"
