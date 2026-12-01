@@ -13,11 +13,9 @@ title: "Wislas E-Adventskalender"
 days:
   - day: 1
     password: "dumbafaia"
-    title: "Glückwunsch und herzlich Willkommen!"
+    title: "Herzlich Willkommen!"
     text: |
-      Von nun an gibt es jeden Tag eine kleine Überraschung für dich.
-
-
+      Von nun an gibt es jeden Tag eine kleine Überraschung für dich. :-*
     video_mp4: /adventskalender/videos/01.mp4
     video_poster: /adventskalender/images/dumba-bells.jpg
     # video_youtube: https://www.youtube.com/watch?v=VIDEO_ID
