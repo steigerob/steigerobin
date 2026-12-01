@@ -15,35 +15,75 @@ days:
     password: "dumbafaia"
     title: "Herzlich Willkommen!"
     text: |
-      Von nun an gibt es jeden Tag eine kleine Überraschung für dich. :-*
+      Bom... a primera palavra beschreibe ich nun auf Deutsch.
+      Es beschreibt eine Person, die sehr gerne Süßigkeiten isst: Schokolade/Kekse "nascht".
+      Und das gesuchte Wort beinhaltet ebenfalls ein Tier, das folgendes Geräusch macht: "Miau"
+      Weißt du, welches Wort ich suche?
+      Bei deinem Offline-Kalender gibt es heute eine wärmende Flasche.
+      Ich weiß, du hattest Schmerzen im Bauch vor ein paar Tagen und ich hoffe sehr, dass diese wärmende Flasche das nächste Mal deine Schmerzen etwas mindern wird.
+      Habe noch einen schönen Tag und wir sehen uns morgen.
     video_mp4: /adventskalender/videos/01.mp4
     video_poster: /adventskalender/images/dumba-bells.jpg
     # video_youtube: https://www.youtube.com/watch?v=VIDEO_ID
     spotify: https://open.spotify.com/track/2XRct9cBtnQYW8M63aoSz9?si=da2bd06de6c74455
 
   - day: 2
-    password: "dumbafaia"
-    title: ""
+    password: "naschkatze"
+    title: "Naschkatze!"
     text: |
-      Dein Text für den 2. Dezember.
+      Das war das gesuchte Wort. Glückwunsch!
+      Das Wort für morgen beschreibt, wenn man einen Song / eine Melodie / ein Lied ständig im Kopf hat. Und es geht nicht mehr aus dem Kopf heraus.
+      Man kann es nicht vergessen. Auch in diesem Wort gibt es ein Tier.
+      Das Tier ist allerdings ganz klein, hat keine Beine und bewegt sich so.
+      Weißt du, welches Wort ich meine?
+    video_mp4: /adventskalender/videos/02.mp4
+    video_poster: /adventskalender/images/naschkatze.jpg
+    spotify: https://open.spotify.com/track/3g0xolh0GGS5czyOg6vXC9?si=db40c1801cc74682
 
   - day: 3
-    password: "dumbafaia"
-    title: ""
+    password: "ohrwurm"
+    title: "Ohrwurm!"
     text: |
-      Dein Text für den 3. Dezember.
+      Genau, das Wort von gestern war der Ohrwurm.
+      Und ich dachte, Ohrwurm passt gut.
+      Weil am ersten Tag kam Jingle Bells.
+      Und Jingle Bells, dieses Lied habe ich in meinem Kopf immer noch, also ist es mein Ohrwurm.
+      Das Wort für morgen beschreibt einen Schmerz.
+      Einen Schmerz "gostosinho", den man hat, nachdem man Sport gemacht hat.
+      Auch dieses Wort enthält ein Tier, das "miau" macht.
+      Dieses Mal ist es allerdings ein männliches Tier.
+      Weißt du, welches Wort ich suche?
+    video_mp4: /adventskalender/videos/03.mp4
+    video_poster: /adventskalender/images/ohrwurm.jpg
+    spotify: https://open.spotify.com/track/7ERR6oaGdjhpjz93yuaBsv?si=13ebdaff80ed4ecc
 
   - day: 4
-    password: "dumbafaia"
-    title: ""
+    password: "muskelkater"
+    title: "Muskelkater!"
     text: |
-      Dein Text für den 4. Dezember.
+      Muskelkater! Das war das Wort, das wir heute gesucht haben.
+      Das Wort für morgen beinhaltet oder beschreibt eine Person, die sehr...
+      ... entschuldigung...
+      ... die sehr viel Glück hat in ihrem Leben.
+      Du sagst immer von dir: 'Eu sou uma pessoa que tem muita sorte.'
+      In Deutsch gibt es ein Wort dafür, ein Substantiv.
+      Und es beinhaltet ebenfalls eine "Frucht", die im Wald wächst auf dem Boden.
+      Man kann sie essen.
+      Aber Vorsicht, einige dieser "Früchte" sind giftig, andere sind halluzinogen.
+      Weißt du, welches Wort ich meine?
+    video_mp4: /adventskalender/videos/04.mp4
+    video_poster: /adventskalender/images/muskelkater.png
+    spotify: https://open.spotify.com/track/7taXf5odg9xCAZERYfyOkS?si=9a636990bbf84d95
 
   - day: 5
-    password: "dumbafaia"
-    title: ""
+    password: "glückspilz"
+    title: "Glückspilz!"
     text: |
-      Dein Text für den 5. Dezember.
+      Glückspilz!
+    video_mp4: /adventskalender/videos/05.mp4
+    video_poster: /adventskalender/images/glueckspilz.jpg
+    spotify: 
+
 
   - day: 6
     password: "dumbafaia"
