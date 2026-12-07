@@ -76,38 +76,48 @@ days:
     spotify: https://open.spotify.com/track/7taXf5odg9xCAZERYfyOkS?si=9a636990bbf84d95
 
   - day: 5
-    password: "glückspilz"
-    title: "Glückspilz!"
+    # password: "glückspilz"
+    title: "Pause!"
     text: |
-      Glückspilz!
-    video_mp4: /adventskalender/videos/05.mp4
-    video_poster: /adventskalender/images/glueckspilz.jpg
-    spotify: 
+      Wochenendpause - Mama ist zu Besuch!
+    # video_mp4: /adventskalender/videos/05.mp4
+    # video_poster: /adventskalender/images/glueckspilz.jpg
+    # spotify: 
 
 
   - day: 6
-    password: "dumbafaia"
-    title: ""
+    # password: "glückspilz"
+    title: "Pause!"
     text: |
-      Dein Text für den 6. Dezember.
+      Wochenendpause - Mama ist zu Besuch!
+      Happy Birthday, Mae! ❤️
 
   - day: 7
-    password: "dumbafaia"
-    title: ""
+    password: "glückspilz"
+    title: "Glückspilz!"
     text: |
-      Dein Text für den 7. Dezember.
+      Unordentliche Kabel.
+    video_mp4: /adventskalender/videos/07.mp4
+    video_poster: /adventskalender/images/glueckspilz.jpg
+    spotify: https://open.spotify.com/intl-de/track/4NiG0C4q2SY2zsQqIccNXy?si=eb0df922d164479d
 
   - day: 8
     password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 8. Dezember.
+    # video_mp4: /adventskalender/videos/05.mp4
+    # video_poster: /adventskalender/images/glueckspilz.jpg
+    # spotify: 
 
   - day: 9
     password: "dumbafaia"
     title: ""
     text: |
       Dein Text für den 9. Dezember.
+    # video_mp4: /adventskalender/videos/05.mp4
+    # video_poster: /adventskalender/images/glueckspilz.jpg
+    # spotify: 
 
   - day: 10
     password: "dumbafaia"
