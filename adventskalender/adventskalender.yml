@@ -12,7 +12,7 @@ title: "Wislas E-Adventskalender"
 
 days:
   - day: 1
-    password: "dumbafaia"
+#    password: "dumbafaia"
     title: "Herzlich Willkommen!"
     text: |
       Bom... a primera palavra beschreibe ich nun auf Deutsch.
@@ -102,109 +102,188 @@ days:
     spotify: https://open.spotify.com/intl-de/track/4NiG0C4q2SY2zsQqIccNXy?si=eb0df922d164479d
 
   - day: 8
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 8. Dezember.
-    # video_mp4: /adventskalender/videos/05.mp4
-    # video_poster: /adventskalender/images/glueckspilz.jpg
-    # spotify: 
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 9
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 9. Dezember.
-    # video_mp4: /adventskalender/videos/05.mp4
-    # video_poster: /adventskalender/images/glueckspilz.jpg
-    # spotify: 
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 10
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 10. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 11
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 11. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 12
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 12. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 13
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 13. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 14
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 14. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 15
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 15. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 16
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 16. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 17
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 17. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 18
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 18. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 19
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 19. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 20
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 20. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 21
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 21. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 22
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 22. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 23
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 23. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
 
   - day: 24
-    password: "dumbafaia"
-    title: ""
+#    password: "dumbafaia"
+    title: "volte mais tarde..."
     text: |
-      Dein Text für den 24. Dezember.
+      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
+      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
+      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+    # video_mp4: /adventskalender/videos/0.mp4
+    video_poster: /adventskalender/images/volte_mais_tarde.png
+    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
