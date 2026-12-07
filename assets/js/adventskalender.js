@@ -486,8 +486,9 @@
 
       const dayElement = root.querySelector(`.ak-day[data-day="${pendingPasswordRequest.day}"]`);
       const expectedPassword = dayElement?.dataset.password || "";
+      const enteredPassword = passwordInput.value.toLocaleLowerCase("de-DE");
 
-      if (passwordInput.value !== expectedPassword) {
+      if (enteredPassword !== expectedPassword.toLocaleLowerCase("de-DE")) {
         passwordInput.setAttribute("aria-invalid", "true");
         if (passwordError) passwordError.hidden = false;
         passwordCard?.classList.remove("is-shaking");
