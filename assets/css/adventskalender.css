@@ -946,6 +946,23 @@ a {
   object-fit: contain;
 }
 
+.ak-poster {
+  margin-top: 20px;
+  padding: 7px;
+  border: 2px solid #c38d2d;
+  border-radius: 16px;
+  background: #201814;
+  box-shadow: 0 10px 30px rgba(65, 32, 9, 0.22);
+}
+
+.ak-poster img {
+  display: block;
+  width: 100%;
+  max-height: 58dvh;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
 .ak-media-status {
   margin: 8px 4px 2px;
   color: #fff4df;

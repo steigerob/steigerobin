@@ -136,6 +136,10 @@ permalink: /adventskalender/
               </div>
             {% elsif entry.video_youtube %}
               <div class="ak-embed ak-youtube" data-youtube-url="{{ entry.video_youtube }}"></div>
+            {% elsif entry.video_poster %}
+              <div class="ak-poster">
+                <img src="{{ entry.video_poster | relative_url }}" alt="Bild zu Türchen {{ day_str }}">
+              </div>
             {% endif %}
 
             {% if entry.spotify %}
