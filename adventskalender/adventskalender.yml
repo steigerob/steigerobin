@@ -76,7 +76,7 @@ days:
     spotify: https://open.spotify.com/track/7taXf5odg9xCAZERYfyOkS?si=9a636990bbf84d95
 
   - day: 5
-    # password: "glückspilz"
+    # password: ""
     title: "Pause!"
     text: |
       Wochenendpause - Mama ist zu Besuch!
@@ -86,7 +86,7 @@ days:
 
 
   - day: 6
-    # password: "glückspilz"
+    # password: ""
     title: "Pause!"
     text: |
       Wochenendpause - Mama ist zu Besuch!
