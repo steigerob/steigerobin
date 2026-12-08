@@ -26,6 +26,7 @@ days:
     video_poster: /adventskalender/images/dumba-bells.jpg
     # video_youtube: https://www.youtube.com/watch?v=VIDEO_ID
     spotify: https://open.spotify.com/track/2XRct9cBtnQYW8M63aoSz9?si=da2bd06de6c74455
+    # Geschenk: Wärmflasche
 
   - day: 2
     password: "naschkatze"
@@ -39,6 +40,7 @@ days:
     video_mp4: /adventskalender/videos/02.mp4
     video_poster: /adventskalender/images/naschkatze.jpg
     spotify: https://open.spotify.com/track/3g0xolh0GGS5czyOg6vXC9?si=db40c1801cc74682
+    # Geschenk: Schoki
 
   - day: 3
     password: "ohrwurm"
@@ -56,6 +58,7 @@ days:
     video_mp4: /adventskalender/videos/03.mp4
     video_poster: /adventskalender/images/ohrwurm.jpg
     spotify: https://open.spotify.com/track/7ERR6oaGdjhpjz93yuaBsv?si=13ebdaff80ed4ecc
+    # Geschenk: Handtrainer groß
 
   - day: 4
     password: "muskelkater"
@@ -74,6 +77,7 @@ days:
     video_mp4: /adventskalender/videos/04.mp4
     video_poster: /adventskalender/images/muskelkater.png
     spotify: https://open.spotify.com/track/7taXf5odg9xCAZERYfyOkS?si=9a636990bbf84d95
+    # Geschenk: Gesichtsmaske
 
   - day: 5
     # password: ""
@@ -83,6 +87,7 @@ days:
     # video_mp4: /adventskalender/videos/05.mp4
     # video_poster: /adventskalender/images/glueckspilz.jpg
     # spotify: 
+    # Geschenk: CamKabel
 
 
   - day: 6
@@ -91,6 +96,7 @@ days:
     text: |
       Wochenendpause - Mama ist zu Besuch!
       Happy Birthday, Mae! ❤️
+    # Geschenk: Cam
 
   - day: 7
     password: "glückspilz"
@@ -100,42 +106,42 @@ days:
     video_mp4: /adventskalender/videos/07.mp4
     video_poster: /adventskalender/images/glueckspilz.jpg
     spotify: https://open.spotify.com/intl-de/track/4NiG0C4q2SY2zsQqIccNXy?si=eb0df922d164479d
+    # Geschenk: Schoki
 
   - day: 8
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "kabelsalat"
+    title: "Kabelsalat"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Ich brauche Schlaf!
+    video_mp4: /adventskalender/videos/08.mp4
+    video_poster: /adventskalender/images/kabelsalat.jpg
+    spotify: https://open.spotify.com/track/1WjCGtkQQZGyTLa1kFpbGk?si=ee2c3c720eac4e2c
+    # Geschenk: Christbaumkugel - Schneemann
 
   - day: 9
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "schlafmütze"
+    title: "Schlafmütze"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Das Gegenteil von Glückspilz. Das Wort beinhaltet ein Tier das fliegt.
+    video_mp4: /adventskalender/videos/09.mp4
+    video_poster: /adventskalender/images/schlafmuetze.jpg
+    spotify: https://open.spotify.com/track/3XbNA2WNMRLT4QRL3ED9QN?si=8e1d8e51ad0b4c64
+    # Geschenk: Schoki
+
 
   - day: 10
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "pechvogel"
+    title: "Pechvogel"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Arrepio em alemão: A gente usa outro animalzinho voador.
+    video_mp4: /adventskalender/videos/10.mp4
+    video_poster: /adventskalender/images/pechvogel.png
+    spotify: https://open.spotify.com/track/3ZCiurkEfttR8vNbxYPnU7?si=2157231fd7164e61
+    # Geschenk: Handtrainer - Öffnen
+
 
   - day: 11
-#    password: "dumbafaia"
+#    password: "gänsehaut" denk daran bei dem bild den witz von ruthe zu erklären
     title: "volte mais tarde..."
     text: |
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
@@ -144,6 +150,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Gesichtsmaske
+
 
   - day: 12
 #    password: "dumbafaia"
@@ -155,6 +163,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Zwerg
+
 
   - day: 13
 #    password: "dumbafaia"
@@ -166,6 +176,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Trainer - Ring
+
 
   - day: 14
 #    password: "dumbafaia"
@@ -177,6 +189,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Schoki
+
 
   - day: 15
 #    password: "dumbafaia"
@@ -188,6 +202,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Christbaumkugel - Geschenke
+
 
   - day: 16
 #    password: "dumbafaia"
@@ -199,6 +215,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Schoki
+
 
   - day: 17
 #    password: "dumbafaia"
@@ -210,6 +228,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Gesichtsmaske
+
 
   - day: 18
 #    password: "dumbafaia"
@@ -221,6 +241,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Creme Bruleé
+
 
   - day: 19
 #    password: "dumbafaia"
@@ -232,6 +254,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Handtrainer - Single
+
 
   - day: 20
 #    password: "dumbafaia"
@@ -243,6 +267,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Wurst
+
 
   - day: 21
 #    password: "dumbafaia"
@@ -254,6 +280,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Krümelmonster
+
 
   - day: 22
 #    password: "dumbafaia"
@@ -265,6 +293,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Gesichtsmaske
+
 
   - day: 23
 #    password: "dumbafaia"
@@ -276,6 +306,8 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Handtrainer Ball
+
 
   - day: 24
 #    password: "dumbafaia"
@@ -287,3 +319,4 @@ days:
     # video_mp4: /adventskalender/videos/0.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    # Geschenk: Augenpads
