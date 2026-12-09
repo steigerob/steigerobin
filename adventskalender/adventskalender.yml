@@ -141,52 +141,46 @@ days:
 
 
   - day: 11
-#    password: "gänsehaut" denk daran bei dem bild den witz von ruthe zu erklären
-    title: "volte mais tarde..."
+    password: "gänsehaut" # denk daran bei dem bild den witz von ruthe zu erklären
+    title: "Gänsehaut"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Nervosidade antes de se apresentar em público: o fevre das lampas
+    video_mp4: /adventskalender/videos/11.mp4
+    video_poster: /adventskalender/images/gaensehaut.jpg
+    spotify: https://open.spotify.com/track/1uGIHeoKcetmxF5KOPmz5d?si=139e5ef3dad443d1
     # Geschenk: Gesichtsmaske
 
 
   - day: 12
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "lampenfieber"
+    title: "Lampenfieber"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Uma ideia louca. Depois de fazer vc talvez percebe que nao era tao inteligente. A palavra contem uma bebida super alcoholica.
+    video_mp4: /adventskalender/videos/12.mp4
+    video_poster: /adventskalender/images/lampenfieber.png
+    spotify: https://open.spotify.com/track/5mYd0UGqAgLUZ60tsqDhsX?si=d0ec355a8d66419a
     # Geschenk: Zwerg
 
 
   - day: 13
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "schnapsidee"
+    title: "Schnapsidee"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Uma pessoa que esta enchendo seu savo pra caralho! Se sente como se uma serra estivesse cortando seus nervos... Odeio essa cancao!
+    video_mp4: /adventskalender/videos/13.mp4
+    video_poster: /adventskalender/images/schnapsidee.png
+    spotify: https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78?si=ef51e615745844ac
     # Geschenk: Trainer - Ring
 
 
   - day: 14
-#    password: "dumbafaia"
+#    password: "nervensäge"
     title: "volte mais tarde..."
     text: |
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/14.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Schoki
@@ -199,7 +193,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/15.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Christbaumkugel - Geschenke
@@ -212,7 +206,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/16.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Schoki
@@ -225,7 +219,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/17.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Gesichtsmaske
@@ -238,7 +232,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/18.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Creme Bruleé
@@ -251,7 +245,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/19.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Handtrainer - Single
@@ -264,7 +258,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/20.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Wurst
@@ -277,7 +271,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/21.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Krümelmonster
@@ -290,7 +284,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/22.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Gesichtsmaske
@@ -303,7 +297,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/23.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Handtrainer Ball
@@ -316,7 +310,7 @@ days:
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/0.mp4
+    # video_mp4: /adventskalender/videos/24.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Augenpads
