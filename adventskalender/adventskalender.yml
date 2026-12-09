@@ -133,7 +133,7 @@ days:
     password: "pechvogel"
     title: "Pechvogel"
     text: |
-      Arrepio em alemão: A gente usa outro animalzinho voador.
+      Arrepio em alemão: A gente em Alemanha usa outro animalzinho voador.
     video_mp4: /adventskalender/videos/10.mp4
     video_poster: /adventskalender/images/pechvogel.png
     spotify: https://open.spotify.com/track/3ZCiurkEfttR8vNbxYPnU7?si=2157231fd7164e61
@@ -144,7 +144,8 @@ days:
     password: "gänsehaut" # denk daran bei dem bild den witz von ruthe zu erklären
     title: "Gänsehaut"
     text: |
-      Nervosidade antes de se apresentar em público: o fevre das lampas
+      Nervosidade antes de se apresentar em público.
+      Estando num escenario sente-se como as lampas estao nos deixando doente - com fevre.
     video_mp4: /adventskalender/videos/11.mp4
     video_poster: /adventskalender/images/gaensehaut.jpg
     spotify: https://open.spotify.com/track/1uGIHeoKcetmxF5KOPmz5d?si=139e5ef3dad443d1
