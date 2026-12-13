@@ -175,34 +175,31 @@ days:
 
 
   - day: 14
-#    password: "nervensäge"
-    title: "volte mais tarde..."
+    password: "nervensäge"
+    title: "Nervensäge"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/14.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Cinema na cabezinha. Vc imaginando uma coisa sem querer.
+    video_mp4: /adventskalender/videos/14.mp4
+    video_poster: /adventskalender/images/nervensaege.png
+    spotify: https://open.spotify.com/intl-de/track/2WjP6HxBOnNNtaQ4LXYK4A?si=363ea392da0f44ed
     # Geschenk: Schoki
 
 
   - day: 15
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "kopfkino"
+    title: "Kopfkino"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/15.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Uma pessoa que tem medo de tudo. Que nao quer se arriscar. Que nao quer se machucar. Que nao quer se decepcionar. Que nao quer se frustrar. Que nao quer se sentir mal.
+      Em alemao a gente chama isso de coelho do medo.
+    video_mp4: /adventskalender/videos/15.mp4
+    video_poster: /adventskalender/images/kopfkino.png
+    spotify: https://open.spotify.com/intl-de/track/4FoG6gTRgMtkKWpk6ygvk9?si=346798880685455b
     # Geschenk: Christbaumkugel - Geschenke
 
 
   - day: 16
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+#    password: "angsthase"
+    title: "Angsthase"
     text: |
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
       Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
