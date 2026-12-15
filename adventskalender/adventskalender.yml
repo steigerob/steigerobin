@@ -201,43 +201,37 @@ days:
 #    password: "angsthase"
     title: "Angsthase"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/16.mp4
+      Hmmmmmm Moqueca.... tenho um fome igual a um urso!
+    video_mp4: /adventskalender/videos/16.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    spotify: https://open.spotify.com/track/4WoeW8p3uAaAusdtEjxAPw?si=493ea485d61044b6 # despues hacer amor
     # Geschenk: Schoki
 
 
   - day: 17
-#    password: "dumbafaia"
+#    password: "bärenhunger"
     title: "volte mais tarde..."
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/17.mp4
+      Uma pessoa super teimosa em alemanha tem uma cabeça gordita!
+    video_mp4: /adventskalender/videos/17.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    spotify: https://open.spotify.com/track/362JmiT5QKBEUByk3ipV0M?si=2de5d2b8935c401c # si te menti
     # Geschenk: Gesichtsmaske
 
 
   - day: 18
-#    password: "dumbafaia"
+#    password: "dickkopf"
     title: "volte mais tarde..."
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
+      Que ta acontecendo enquanto eu te vejo? - Batimento cardiaco acelerado!
     # video_mp4: /adventskalender/videos/18.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+    spotify: https://open.spotify.com/track/23r1Kyn3hD7gRAgxWkW5Bb?si=f8b8a90d996741db # ultimo xote do ano
     # Geschenk: Creme Bruleé
 
 
   - day: 19
-#    password: "dumbafaia"
+#    password: "Herzklopfen"
     title: "volte mais tarde..."
     text: |
       Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
