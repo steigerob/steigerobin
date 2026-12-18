@@ -231,15 +231,13 @@ days:
 
 
   - day: 19
-#    password: "Herzklopfen"
-    title: "volte mais tarde..."
+    password: "herzklopfen"
+    title: "Herzklopfen"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/19.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png #herzklopfen.jpg
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      Um galo / caroco da geada --> Pessoa q sente muito frio.
+    video_mp4: /adventskalender/videos/19.mp4
+    video_poster: /adventskalender/images/herzklopfen.jpg
+    spotify: https://open.spotify.com/track/0aJcR4COHLndzrJya4nBBc?si=e836cefe69854030
     # Geschenk: Handtrainer - Single
 
 
@@ -252,6 +250,7 @@ days:
       Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
     # video_mp4: /adventskalender/videos/20.mp4
     video_poster: /adventskalender/images/volte_mais_tarde.png
+    # video_poster: /adventskalender/images/frostbeule.jpg
     spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
     # Geschenk: Wurst
 
