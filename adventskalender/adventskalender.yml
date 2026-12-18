@@ -242,16 +242,13 @@ days:
 
 
   - day: 20
-#    password: "dumbafaia"
-    title: "volte mais tarde..."
+    password: "frostbeule"
+    title: "Frostbeule"
     text: |
-      Tristemente seu marido maravilhoso está um pouquinho atrassado com a preparação da portinha do calendario de natal de hoje...
-      Ele nao tem nenhuma culpa, e definitivamente nao é por causa do TDAH.
-      Ele te ama muito e quer te ver feliz. Ele vai fazer tudo com muito carinho e amor para você.
-    # video_mp4: /adventskalender/videos/20.mp4
-    video_poster: /adventskalender/images/volte_mais_tarde.png
-    # video_poster: /adventskalender/images/frostbeule.jpg
-    spotify: https://open.spotify.com/intl-de/track/6D62IWSzi279rFxlOfMNxo?si=a41d8098faba423b
+      A coruja da noite ;-)
+    video_mp4: /adventskalender/videos/20.mp4
+    video_poster: /adventskalender/images/frostbeule.jpg
+    spotify: https://open.spotify.com/track/16QJm3iiWeZLtttaWiprPG?si=LxYbQNKYSrSc7QWv5kMlmA&utm_source=copy-link
     # Geschenk: Wurst
 
 
